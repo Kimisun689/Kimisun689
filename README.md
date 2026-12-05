@@ -1,6 +1,6 @@
 <!-- Header Section -->
 <h1 align="center">👋 Hi, I'm <strong>Kimi Sun</strong></h1>
-<h3 align="center">Full-Stack Developer | ENTJ | BNDS G10 Student | AI Researcher</h3>
+<h3 align="center">Full-Stack Developer | BNDS G10 Student | AI Researcher</h3>
 
 <p align="center">
     Exploring <strong>AI</strong>, <strong>web3</strong>, and <strong>digital innovation</strong><br>
@@ -13,7 +13,7 @@
 ### Projects I've Built or Contributed To  
 [**clingword.com**](https://clingword.com) — AI Vocabulary Learning Tool  
 [**leoc.li**](https://leoc.li) — AI Email Assistant (under maintainance)  
-[**aiva.website**](https://aiva.website) — the ultimate video AI
+[**aiva.website**](https://aiva.website) — the ultimate video AI (archived)
 
 ---
 
