@@ -3,7 +3,7 @@
 <h3 align="center">Full-Stack Developer | BNDS G10 Student | AI Researcher</h3>
 
 <p align="center">
-    Exploring <strong>AI</strong>, <strong>web3</strong>, and <strong>digital innovation</strong><br>
+    Exploring <strong>ML</strong>, <strong>web3</strong>, and <strong>start-ups</strong><br>
     Turning ideas into interactive, intelligent experiences
 </p>
 
