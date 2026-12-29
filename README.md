@@ -4,7 +4,6 @@
 
 <p align="center">
     Exploring <strong>ML</strong>, <strong>web3</strong>, and <strong>start-ups</strong><br>
-    Learn more in my personal website: https://kimi-sun.com/
 </p>
 
 ---
